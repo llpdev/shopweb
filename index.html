@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>精选商品</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="shop-page">
+      <section class="toolbar-band" aria-label="商品展示">
+        <div>
+          <h1>精选AI商品</h1>
+          <p>本站提供各种AI账号（稳定运行2年）包括：ChatGPT、Claude、Grok、Gemini等 。</p>
+        </div>
+        <div class="tools">
+          <label class="search-box">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <path d="m20 20-3.4-3.4"></path>
+            </svg>
+            <input id="searchInput" type="search" placeholder="搜索商品" autocomplete="off" />
+          </label>
+          <select id="categoryFilter" aria-label="按分类筛选"></select>
+        </div>
+      </section>
+
+      <section class="product-grid" id="productGrid" aria-live="polite"></section>
+    </main>
+
+    <button class="float-service" type="button" id="serviceBtn" aria-label="联系客服">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M21 15a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4Z"></path>
+        <path d="M8 9h8M8 13h5"></path>
+      </svg>
+      <span>人工<br />客服</span>
+    </button>
+
+    <dialog class="qr-dialog" id="qrDialog">
+      <article class="qr-card">
+        <button class="close-btn" type="button" id="closeQr" aria-label="关闭二维码窗口">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+        <p class="qr-eyebrow">添加下面客服购买</p>
+        <h2 id="qrProductName">联系客服下单</h2>
+        <img class="qr-image" src="https://i.postimg.cc/BnQcx1Rj/wei-xin-tu-pian-20260709182209-9244-683.jpg" alt="购买二维码" />
+        <p class="qr-tip">扫码添加微信，备注：想要买哪个商品。联系客服确认购买。</p>
+      </article>
+    </dialog>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
