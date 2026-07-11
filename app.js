@@ -3,7 +3,7 @@ const products = [
     id: "chatgpt-plus-sale",
     name: "ChatGPT Plus 成品号",
     category: "CHATGPT PLUS",
-    price: 140,
+    price: 180,
     stock: "库存充足",
     delivery: "客服交付",
     mark: "PLUS 成品号",
